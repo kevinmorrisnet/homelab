@@ -45,6 +45,11 @@ data:
             icon: prometheus.png
             description: Metrics
 
+        - Alertmanager:
+            href: http://192.168.1.250:9093
+            icon: alertmanager.png
+            description: Alerts
+
         - Pgadmin:
             href: http://192.168.1.243
             icon: pgadmin.png
