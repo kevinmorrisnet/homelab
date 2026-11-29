@@ -74,6 +74,8 @@ spec:
                   storage: 10Gi
 
     alertmanager:
+      service:
+        type: LoadBalancer
       alertmanagerSpec:
         storage:
           volumeClaimTemplate:
