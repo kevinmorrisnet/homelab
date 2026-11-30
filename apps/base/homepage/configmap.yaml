@@ -142,8 +142,8 @@ data:
         diskUnits: bytes
     - openmeteo:
         label: Morrisville # optional
-        latitude: 35.8235
-        longitude: -78.8256
+        latitude: 35.82
+        longitude: -78.82
         timezone: America/NewYork # optional
         units: imperial # or metric
         cache: 5 # Time in minutes to cache API responses, to stay within limits
