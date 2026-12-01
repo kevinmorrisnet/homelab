@@ -71,7 +71,8 @@ spec:
               accessModes: ["ReadWriteOnce"]
               resources:
                 requests:
-                  storage: 10Gi
+                  # Matches pre-provisioned PV nfs-pv-prometheus (50Gi, bound via claimRef)
+                  storage: 50Gi
 
     alertmanager:
       service:
