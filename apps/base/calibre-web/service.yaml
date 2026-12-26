@@ -3,6 +3,8 @@ kind: Service
 metadata:
   name: calibre-web
   namespace: calibre-web
+  annotations:
+    metallb.io/loadBalancerIPs: 192.168.1.236
 spec:
   type: LoadBalancer
   selector:

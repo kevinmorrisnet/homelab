@@ -59,6 +59,8 @@ spec:
     prometheus:
       service:
         type: LoadBalancer
+        annotations:
+          metallb.io/loadBalancerIPs: 192.168.1.233
       prometheusSpec:
         retention: 90d
         retentionSize: 40GB
@@ -77,6 +79,8 @@ spec:
     alertmanager:
       service:
         type: LoadBalancer
+        annotations:
+          metallb.io/loadBalancerIPs: 192.168.1.234
       alertmanagerSpec:
         storage:
           volumeClaimTemplate:

@@ -4,7 +4,7 @@ metadata:
   name: wallabag
   namespace: wallabag
   annotations:
-    metallb.io/loadBalancerIPs: 192.168.1.244
+    metallb.io/loadBalancerIPs: 192.168.1.237
 spec:
   type: LoadBalancer
   selector:

@@ -41,22 +41,22 @@ data:
             description: Monitoring
 
         - Prometheus:
-            href: http://192.168.1.240:9090/query
+            href: http://192.168.1.233:9090/query
             icon: prometheus.png
             description: Metrics
 
         - Alertmanager:
-            href: http://192.168.1.250:9093
+            href: http://192.168.1.234:9093
             icon: alertmanager.png
             description: Alerts
 
         - Pgadmin:
-            href: http://192.168.1.243
+            href: http://192.168.1.235
             icon: pgadmin.png
             description: Database
 
         - ArgoCD:
-            href: http://192.168.1.246
+            href: http://192.168.1.231
             icon: argo-cd.png
             description: Gitops
 
@@ -77,7 +77,7 @@ data:
             description: Audiobookshelf
 
         - Calibre:
-            href: http://192.168.1.242:8083
+            href: http://192.168.1.236:8083
             icon: calibre.png
             description: Calibre
 
@@ -99,7 +99,7 @@ data:
 
     - Consuming:
         - Wallabag:
-            href: http://192.168.1.244
+            href: http://192.168.1.237
             icon: wallabag.png
             description: Wallabag
 

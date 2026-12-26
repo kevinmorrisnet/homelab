@@ -4,7 +4,7 @@ metadata:
   name: pgadmin-service
   namespace: pgadmin
   annotations:
-    metallb.io/loadBalancerIPs: 192.168.1.243
+    metallb.io/loadBalancerIPs: 192.168.1.235
 spec:
   selector:
     app: pgadmin
