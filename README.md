@@ -40,7 +40,7 @@ automated dependency updates, and external access via Cloudflare tunnels.
 | Homepage | 2.10.0 | kevinhomepage.net | Personal dashboard |
 | Linkding | 1.47.0 | linkding.kevin-morris.net | Bookmark manager |
 | Mealie | 3.33.0 | mealie.kevin-morris.net | Recipe manager |
-| Grafana | 3.11.0 (kube-prometheus-stack) | grafana.kevin-morris.net | Cluster monitoring |
+| Grafana | 81.2.2 (kube-prometheus-stack) | grafana.kevin-morris.net | Cluster monitoring |
 
 ---
 
