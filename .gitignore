@@ -1,0 +1,26 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+kubeconfig
+*.kubeconfig
+age-keys.txt
+keys.txt
+
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+crash.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
